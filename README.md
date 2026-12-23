@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Kaze Keza (`kiiromate`)
 
-<!--
-**kiiromate/kiiromate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer based in Kigali. I build local-first tools, web applications, and practical AI-assisted workflows using **TypeScript, React/Next.js, Python, and Supabase**.
 
-Here are some ideas to get you started:
+#### Selected Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Stack | Notes |
+| --- | --- | --- |
+| **[JATA Lite](https://github.com/kiiromate/JATA-Lite-Personal-Opportunity-OS)** | TypeScript, Vite, Node.js, Vitest | Local-first opportunity triage and application-kit OS with deterministic scoring, CLI, and web console. No auto-apply or scraping. |
+| **[JATA v2](https://github.com/kiiromate/jata-v2)** ([Live](https://jata-app.vercel.app)) | TypeScript, React, Supabase, Chrome MV3 | Job application tracker & tailoring monorepo with browser extension capture, RLS security tests, and DOCX/PDF export. |
+
+#### Core Stack
+
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, Zustand, TanStack Query
+- **Backend & Data:** Node.js, Supabase (PostgreSQL, Edge Functions, RLS), REST APIs
+- **Tooling & QA:** pnpm workspaces, Turborepo, Vitest, Playwright, GitHub Actions
+
+#### Elsewhere
+
+- X / Twitter: [@Kaze_Keza](https://x.com/Kaze_Keza)
+- LinkedIn: [in/jbkk](https://www.linkedin.com/in/jbkk)
